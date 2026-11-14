@@ -107,3 +107,74 @@ a.pg-card:hover .more svg{transform:translateX(4px)}
 .hero-fig .i3d{position:absolute;left:-30px;bottom:-30px;--i:128px;z-index:2}
 .pghero{overflow:hidden}
 @media (max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-fig{display:none}}
+
+/* portfolio: customer logos -> what we made */
+.pf-wall{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:40px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.pf-wall li{border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0}
+.pf-tile{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;height:clamp(120px,11vw,160px);padding:22px;text-decoration:none;color:var(--text);transition:background .25s}
+.pf-tile .pf-logo{max-width:78%;max-height:64px;width:auto;height:auto;object-fit:contain;transition:transform .35s var(--ease)}
+.pf-tile .pf-wm{font-family:'Anta',sans-serif;font-size:clamp(17px,1.5vw,22px);letter-spacing:.06em;text-transform:uppercase;text-align:center;line-height:1.1}
+.pf-n{font-size:12.5px;font-weight:600;color:var(--text-2);letter-spacing:.04em;opacity:0;transform:translateY(4px);transition:.3s}
+.pf-tile:hover,.pf-tile:focus-visible,.pf-tile.on{background:var(--paper)}
+.pf-tile:hover .pf-logo,.pf-tile.on .pf-logo{transform:scale(1.05)}
+.pf-tile:hover .pf-n,.pf-tile:focus-visible .pf-n,.pf-tile.on .pf-n{opacity:1;transform:none}
+.pf-tile::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--magenta),var(--violet,#7B3FE4),var(--blue,#0A86FF));transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease)}
+.pf-tile.on::after,.pf-tile:hover::after{transform:scaleX(1)}
+.pf-hint{margin-top:14px;font-size:14.5px;color:var(--text-2)}
+
+.pf-panels{margin-top:46px;scroll-margin-top:90px}
+.pf-brand{display:block;scroll-margin-top:96px;padding-top:6px;margin-top:64px}
+.pf-brand:target .pf-head{box-shadow:inset 3px 0 0 var(--magenta);padding-left:18px}
+
+@keyframes pfin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.pf-head{display:flex;align-items:center;gap:clamp(20px,3vw,44px);padding-bottom:6px;border-bottom:1px solid var(--line);margin-bottom:6px;flex-wrap:wrap}
+.pf-head .pf-logo.big{max-width:190px;max-height:84px;width:auto;height:auto;object-fit:contain}
+.pf-head .pf-wm{font-family:'Anta',sans-serif;font-size:30px;text-transform:uppercase;letter-spacing:.05em;padding:14px 18px;border:1px solid var(--line);border-radius:8px}
+.pf-meta{margin-top:8px;font-size:15px}
+
+@media (max-width:760px){.pf-wall{grid-template-columns:repeat(2,minmax(0,1fr))}.pf-tile{height:112px}.pf-n{opacity:1;transform:none}.pf-head .pf-logo.big{max-width:150px}}
+@media (prefers-reduced-motion:reduce){.pf-brand:target{animation:none}}
+.pf-brand .pg-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:1000px){.pf-brand .pg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.pf-brand .pg-grid{grid-template-columns:1fr}}
+
+.pf-sub{margin-top:44px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-2);font-weight:600}
+.pf-sub+.pf-wall{margin-top:16px}
+.pf-part{margin-top:72px;padding-top:44px;border-top:1px solid var(--line)}
+.pf-part-h{display:flex;align-items:center;gap:clamp(22px,3.4vw,52px);flex-wrap:wrap}
+.pf-part-h .pf-logo.big{max-width:240px;max-height:90px;width:auto;height:auto;object-fit:contain}
+.pf-part-h .lead{max-width:62ch}
+.pf-part .pf-wall{margin-top:34px}
+.pf-tile.pf-df::before{content:"Our partner";position:absolute;top:10px;left:12px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--magenta)}
+@media (max-width:760px){.pf-part-h .pf-logo.big{max-width:180px}}
+
+.pf-wall.c5{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media (max-width:1000px){.pf-wall.c5{grid-template-columns:repeat(5,minmax(0,1fr))}.pf-wall.c5 .pf-tile{padding:14px}}
+@media (max-width:760px){.pf-wall.c5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pf-tile.static{cursor:default}.pf-tile.static:hover{background:#fff}.pf-tile.static::after{display:none}.pf-tile.static:hover .pf-logo{transform:none}
+
+.pf-n{opacity:1!important;transform:none!important;color:var(--text-2)}.pf-n i{font-style:normal;margin-left:2px;color:var(--magenta)}
+.pf-panels{margin-top:30px}
+.pf-brand .pg-grid{margin-top:26px}
+.pf-note{margin-top:10px;font-size:15px}
+.pf-sub{display:none}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.pf-tile.pf-df{padding-top:34px}
+
+.pf-blank{background:var(--paper);min-height:clamp(120px,11vw,160px)}
+@media (max-width:760px){.pf-blank:nth-last-child(n+2){display:none}.pf-blank{min-height:112px}}
+.pf-wall.c5{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:1000px){.pf-wall.c5{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:760px){.pf-wall.c5{grid-template-columns:repeat(3,minmax(0,1fr))}.pf-wall.c5 .pf-tile{padding:10px;height:104px}.pf-wall.c5 .pf-logo{max-height:44px}.pf-wall.c5 .pf-n{font-size:11px}}
+#partnership .pf-part{margin-top:0;padding-top:0;border-top:0}
+
+.pf-wall.c5{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1000px){.pf-wall.c5{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:760px){.pf-wall.c5{grid-template-columns:repeat(2,minmax(0,1fr))}.pf-wall.c5 .pf-tile{padding:14px;height:112px}.pf-wall.c5 .pf-logo{max-height:56px}.pf-wall.c5 .pf-n{font-size:12.5px}}
+.hero-fig>img{position:absolute;inset:0;width:100%;height:100%;object-position:62% 35%}
+.hero-fig>img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:62% 35%}
+.hero-fig>img[src*="qc-baby-sleepsuit"]{object-position:80% 40%!important}
+.pf-note a{color:var(--magenta);text-decoration:underline;text-underline-offset:3px}
+.pf-head h3.h2{margin-top:0}
+#customers .h2{max-width:26ch}
