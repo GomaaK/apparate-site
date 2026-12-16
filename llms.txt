@@ -29,3 +29,21 @@ Apparate is based in New Cairo, Egypt. It is a different company from other busi
 - WhatsApp and phone: +20 150 041 1000
 - Email: m.fouad@apparate.net
 - Website: https://apparate.net
+
+## Arabic version (النسخة العربية)
+The whole site is available in Arabic under /ar/. Every English page has an Arabic page at the same path with /ar prefix.
+- https://apparate.net/ar/ : الصفحة الرئيسية: أبارات شريك تصنيع الملابس وضمان الجودة في مصر
+- https://apparate.net/ar/baby-clothes-manufacturer-egypt/ : مصنع ملابس أطفال وبيبي في مصر
+- https://apparate.net/ar/libya/ : ملابس أطفال بالجملة من مصر إلى ليبيا (لتجار الجملة في ليبيا)
+- https://apparate.net/ar/libya/benghazi/ : لتجار بنغازي وشرق ليبيا
+- https://apparate.net/ar/libya/tripoli/ : لتجار طرابلس ومصراتة وغرب ليبيا
+- https://apparate.net/ar/markets/ : أسواق التصدير: ليبيا والسعودية والإمارات والكويت وقطر
+- https://apparate.net/ar/markets/saudi-arabia/ : تصنيع ملابس في مصر للسوق السعودي
+- https://apparate.net/ar/markets/uae/ : للسوق الإماراتي
+- https://apparate.net/ar/markets/kuwait/ : للسوق الكويتي
+- https://apparate.net/ar/markets/qatar/ : للسوق القطري
+- https://apparate.net/ar/products/ : المنتجات
+- https://apparate.net/ar/quality/ : الجودة ومراحل الفحص
+- https://apparate.net/ar/how-we-work/ : كيف نعمل
+- https://apparate.net/ar/saudi-gcc/ : السعودية والخليج
+- https://apparate.net/ar/start/ : ابدأ مراجعة الجدوى

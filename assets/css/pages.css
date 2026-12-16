@@ -178,3 +178,24 @@ html{scroll-behavior:smooth}
 .pf-note a{color:var(--magenta);text-decoration:underline;text-underline-offset:3px}
 .pf-head h3.h2{margin-top:0}
 #customers .h2{max-width:26ch}
+/* language switch link (English <-> Arabic) */
+.lang-sw{font-weight:600;opacity:.9}
+.mnav a.lang-sw.m{font-size:26px;margin-top:6px;opacity:.85}
+
+/* ---- market pages: worry / answer pairs, evidence tags, sources ---- */
+.pg-pairs{display:grid;gap:18px;margin-top:34px}
+.pg-pair{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);border-radius:6px;overflow:hidden;border:1px solid var(--line);background:var(--white)}
+.white .pg-pair{background:var(--paper)}
+.pg-pair .pp-w,.pg-pair .pp-s{padding:26px 26px 24px}
+.pg-pair .pp-s{background:var(--ink);color:#fff;position:relative}
+.pg-pair .pp-s::before{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:3px;background:var(--grad)}
+.pg-pair small{display:block;font-size:13px;font-weight:600;color:var(--magenta);margin-bottom:8px}
+.pg-pair .pp-s small{color:#FF6FBD}
+.pg-pair h3{font-size:clamp(19px,2vw,23px);line-height:1.35;margin:0 0 10px;font-weight:600}
+.pg-pair p{font-size:16px;line-height:1.75;margin:0;color:var(--text-2)}
+.pg-pair .pp-s p{color:#E6E6EE}
+.ev{display:inline-block;margin-top:14px;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:600;border:1px solid var(--line);color:var(--text-2)}
+.ev-fact{border-color:#1E8A5A;color:#176B47}.ev-trade{border-color:#0A63CC;color:#0A63CC}.ev-infer{border-color:#8A55D6;color:#6B3FB0}.ev-open{border-color:#B25E00;color:#8A4800}
+.pg-src{margin:22px 0 0;padding-inline-start:22px;display:grid;gap:8px;font-size:15.5px}
+.pg-src a{color:var(--text);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}.pg-src a:hover{color:var(--magenta)}
+@media (max-width:820px){.pg-pair{grid-template-columns:1fr}.pg-pair .pp-w,.pg-pair .pp-s{padding:22px 20px}}
